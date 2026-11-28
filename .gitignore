@@ -47,3 +47,5 @@ yarn-error.*
 storybook-static/
 
 *storybook.log
+.vercel
+.env*
