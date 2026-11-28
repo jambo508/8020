@@ -45,3 +45,5 @@ yarn-error.*
 
 # Storybook
 storybook-static/
+
+*storybook.log
